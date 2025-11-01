@@ -1,0 +1,118 @@
+/* COLLECTION */
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #000000;
+  color: #EAEAEA;
+  margin: 0;
+  padding: 0; 
+  line-height: 1.3;
+  font-size: 16px;
+  min-height: 100vh;
+  max-width: 100vw;
+}
+
+img {
+  max-width: 100%;
+}
+
+
+header{
+  background-color: rgba(175, 173, 173, 0.6);
+  max-width: 300px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 0px;
+  padding: 8px;
+  border-radius: 32px;
+  position: sticky;
+  top: 16px;
+  display: grid;
+  grid-template-columns: 45% 25% 25%;
+  align-items: center;
+  backdrop-filter: blur(3px);
+}
+
+a{
+  color: #eeeeee;
+  text-decoration: none;
+}
+
+header a {
+  margin: 0;
+}
+
+footer{
+  text-align: center;
+  color: aquamarine;
+
+}
+
+.button {
+  border: 1px solid;
+  padding: 8px 16px 8px 16px;
+  border-radius: 32px;
+
+}
+
+a:hover {
+  opacity: 50%;
+
+}
+
+main {
+padding: 18px;
+max-width: 1000px;
+margin: 0 auto;
+min-height: 90vh;
+}
+
+.bg-image {
+  background-image: url(images/Cat\ with\ dark\ bg.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+
+
+.grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+  gap: 16px;
+}
+
+.center-align{
+  text-align: center;
+} 
+
+h3{
+  margin: 8
+}
+
+a{
+  margin: 0 0 24px 0;
+  color:rgb(255, 0, 144) 
+}
+
+h1{
+  margin-bottom: 23px;
+  color: rgb(255, 0, 132);
+}
+
+p{
+  margin-bottom: 0 0 25 0;
+  color: rgb(255, 0, 166);
+}
+
+.vertical-align{
+  display: grid;
+  align-items: center;
+}
+.max-width{
+  max-width: 300px;
+}
